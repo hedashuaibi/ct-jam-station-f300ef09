@@ -1,0 +1,53 @@
+.midi-keyboard
+	+editor(400px, 334px)
+	min-width: 400px
+	.header
+		+header-height(10px)
+		display: block
+	.body
+		padding: 0px
+		.keys
+			user-select: none
+			height: 90px
+			vertical-align: top
+			touch-action: none
+			> *
+				display: inline-block
+				vertical-align: top
+				border-top: 0px
+				box-sizing: border-box
+				box-shadow: 0 0 1px #aaa
+				float: left
+				position: relative
+				cursor: pointer
+				touch-action: none
+				> span
+					position: absolute
+					bottom: 2px
+					width: 100%
+					text-align: center
+					color: #777
+					touch-action: none
+
+			.white
+				width: 3.57%
+				height: 100%
+				background: #e5e5e5
+				color: #333
+				z-index: 0
+				box-shadow: 0 0 1px #777, inset 0px -1px 1px 1px #ddd
+				&:hover, &.on
+					background: #d5d5d5
+			.black
+				width: 2%
+				height: 67%
+				background: #555
+				color: #eee
+				margin: 0px
+				&:not(:first-child)
+					margin-left: -1%
+				z-index: 99
+				&:hover, &.on
+					background: #444
+				& + .white
+					margin-left: -1%
